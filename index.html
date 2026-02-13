@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valentine Letter</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Aldrich&family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet" />
+</head>
+  
+
+<body>
+
+<!-- ================= SLIDER ================= -->
+
+<div class="slider-wrapper">
+  <button class="nav left" onclick="moveSlide(-1)">&#10094;</button>
+
+  <div class="slider" id="slider">
+
+    <!-- Moments Slide -->
+    <div class="slide">
+      <img src="folder.png" class="icon" onclick="toggleGallery()" />
+      <p>♡ Moments ♡</p>
+    </div>
+
+    <!-- Letter Slide -->
+    <div class="slide">
+      <img src="envelope.png" class="icon" onclick="openLetter()" />
+      <p>♡ Letter For You ♡</p>
+    </div>
+
+    <!-- Words Slide -->
+    <div class="slide">
+      <img src="letter_icon.png" class="icon" onclick="openLetterDrop()" />
+      <p>♡ Words ♡</p>
+    </div>
+
+  </div>
+
+  <button class="nav right" onclick="moveSlide(1)">&#10095;</button>
+</div>
+
+
+<!-- ================= LETTER WINDOW ================= -->
+
+<div id="letter-container">
+  <div class="letter-window">
+    <button onclick="closeLetter()">✕</button>
+
+
+    <h1 id="letter-title">Will you be my Valentine?</h1>
+
+    <img src="cat_heart.gif" class="cat" id="letter-cat" />
+
+    <div class="buttons" id="letter-buttons">
+      <img src="yes.png" class="btn yes-btn" alt="Yes" />
+      <div class="no-wrapper">
+        <img src="no.png" class="btn no-btn" alt="No" />
+      </div>
+    </div>
+
+    <p id="final-text" class="final-text">
+      <strong>Valentine Date:</strong> Meow Restaurant whenever you come back! ♡♡
+    </p>
+  </div>
+</div>
+
+
+<!-- ================= GALLERY ================= -->
+
+<div id="gallery" class="gallery">
+  <button onclick="closeGallery()">✕</button>
+  <button class="gallery-nav left" onclick="moveGallery(-1)">&#10094;</button>
+
+  <div class="gallery-track" id="gallery-track">
+    <img src="images/pic1.jpeg" onclick="openPreview(this)">
+    <img src="images/pic2.jpeg" onclick="openPreview(this)">
+    <img src="images/pic3.jpeg" onclick="openPreview(this)">
+    <img src="images/pic4.jpeg" onclick="openPreview(this)">
+  </div>
+
+  <button class="gallery-nav right" onclick="moveGallery(1)">&#10095;</button>
+</div>
+
+
+
+<!-- ================= DROP LETTER ================= -->
+
+<div id="dropLetter" class="drop-letter">
+  <div id="letterDropContent" class="letter-content">
+    <button onclick="closeDropLetter()">✕</button>
+    <h2>For You ❤️</h2>
+    <p>You make my world brighter every single day.</p>
+  </div>
+</div>
+
+  <!-- IMAGE PREVIEW (PUT HERE) -->
+  <div id="imagePreview" class="image-preview">
+    <span class="close-preview" onclick="closePreview()">✕</span>
+    <img id="previewImg">
+  </div>
+  
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
